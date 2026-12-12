@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "73b39309a88b57617acb7782311fa157",
+    "content-hash": "fdc4f45abfa98e345da9113b1fc76b29",
     "packages": [
         {
             "name": "api-platform/doctrine-common",
@@ -580,16 +580,16 @@
         },
         {
             "name": "api-platform/json-schema",
-            "version": "v5.0.5",
+            "version": "v5.0.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/api-platform/json-schema.git",
-                "reference": "a8cf28db5cbdda53e070da342ebb800d7801c696"
+                "reference": "8fedf91665f30aac287c2abbfd2d0462a69e3dc5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/api-platform/json-schema/zipball/a8cf28db5cbdda53e070da342ebb800d7801c696",
-                "reference": "a8cf28db5cbdda53e070da342ebb800d7801c696",
+                "url": "https://api.github.com/repos/api-platform/json-schema/zipball/8fedf91665f30aac287c2abbfd2d0462a69e3dc5",
+                "reference": "8fedf91665f30aac287c2abbfd2d0462a69e3dc5",
                 "shasum": ""
             },
             "require": {
@@ -655,9 +655,10 @@
                 "swagger"
             ],
             "support": {
-                "source": "https://github.com/api-platform/json-schema/tree/v5.0.5"
+                "source": "https://github.com/api-platform/json-schema/tree/v5.0.11"
             },
-            "time": "2026-10-15T06:44:23+00:00"
+            "time": "2026-12-01T16:25:25+00:00",
+            "published-time": "2026-12-04T18:30:12+00:00"
         },
         {
             "name": "api-platform/jsonld",
@@ -9166,7 +9167,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-24T05:20:52+00:00"
+            "time": "2026-09-24T05:20:52+00:00",
+            "published-time": "2026-09-30T10:23:49+00:00"
         },
         {
             "name": "symfony/property-access",
@@ -10802,7 +10804,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-12T14:32:04+00:00"
+            "time": "2026-10-12T14:32:04+00:00",
+            "published-time": "2026-10-14T06:48:53+00:00"
         },
         {
             "name": "symfony/validator",
